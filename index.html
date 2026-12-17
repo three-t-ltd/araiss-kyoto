@@ -376,6 +376,40 @@
       line-height: 1.75;
     }
 
+    /* ===== 事業内容：写真つき紹介 ===== */
+    .service-features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+      margin-top: 40px;
+    }
+    .service-feature {
+      background: var(--color-surface2);
+      border: 1px solid var(--color-border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .service-feature-photos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      aspect-ratio: 8/3;
+    }
+    .service-feature-photos div { overflow: hidden; }
+    .service-feature-photos img {
+      width: 100%; height: 100%;
+      object-fit: cover; display: block;
+    }
+    .service-feature-photos .on-white { background: #fff; }
+    .service-feature-photos .on-white img { object-fit: contain; }
+    .service-feature-body { padding: 20px 24px 24px; }
+    .service-feature-body h3 {
+      font-size: 1.05rem; font-weight: 700; margin-bottom: 8px;
+    }
+    .service-feature-body p {
+      font-size: 0.85rem; color: var(--color-text-sub); line-height: 1.75;
+    }
+
     /* ===== 対応領域（フロー） ===== */
     .flow-section {
       background: var(--color-bg);
@@ -1128,6 +1162,29 @@
         </div>
 
       </div>
+
+      <div class="service-features">
+        <div class="service-feature fade-up">
+          <div class="service-feature-photos">
+            <div><img src="assets/gallery-09.jpg" alt="機械加工した軸・リング・ブロック部品" loading="lazy"></div>
+            <div><img src="assets/gallery-10.jpg" alt="機械加工した円筒部品と歯付きリング" loading="lazy"></div>
+          </div>
+          <div class="service-feature-body">
+            <h3>機械加工の製作品</h3>
+            <p>旋盤・フライスで削り出した部品の一例です。精度の求められる部品も1個から対応します。</p>
+          </div>
+        </div>
+        <div class="service-feature fade-up">
+          <div class="service-feature-photos">
+            <div class="on-white"><img src="assets/gallery-11.jpg" alt="陶芸用電気窯（大型・扉式）" loading="lazy"></div>
+            <div class="on-white"><img src="assets/gallery-12.jpg" alt="陶芸用電気窯（小型・上蓋式）" loading="lazy"></div>
+          </div>
+          <div class="service-feature-body">
+            <h3>陶芸用電気窯</h3>
+            <p>筐体の板金・溶接から、温度制御の電装・組立まで一貫して製造しています。写真は製品の一例です。</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -1277,9 +1334,9 @@
 
         <div class="case-card fade-up">
           <div style="display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;height:220px;overflow:hidden;gap:2px;">
-            <div style="overflow:hidden;grid-row:span 2;"><img src="assets/case-nidec1.jpg" alt="ニデックドライブテクノロジー向け電気窯" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
-            <div style="overflow:hidden;"><img src="assets/case-nidec2.jpg" alt="電気窯カタログ" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
-            <div style="overflow:hidden;"><img src="assets/case-nidec3.jpg" alt="電気窯カタログ" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
+            <div style="overflow:hidden;grid-row:span 2;background:#fff;"><img src="assets/gallery-11.jpg" alt="陶芸用電気窯（大型・扉式）" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
+            <div style="overflow:hidden;background:#fff;"><img src="assets/gallery-12.jpg" alt="陶芸用電気窯（小型・上蓋式）" style="width:100%;height:100%;object-fit:contain;display:block;"></div>
+            <div style="overflow:hidden;"><img src="assets/case-nidec1.jpg" alt="電気窯用の溶接フレーム" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
           </div>
           <div class="case-content">
             <span class="case-tag">板金・電装・組立</span>
